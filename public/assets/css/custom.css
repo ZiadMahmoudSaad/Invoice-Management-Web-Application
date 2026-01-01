@@ -1,0 +1,49 @@
+/* Valex logo override
+.desktop-logo .main-logo {
+    width: 190px;
+    height: 80px;
+    max-height: none;
+} */
+
+/* .desktop-logo {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.desktop-logo .main-logo {
+    width: 139px;
+    height: auto;
+    max-height: none;
+    image-rendering: auto;
+    vertical-align: middle;
+    transform: none;
+}
+.app-header {
+    display: flex;
+    align-items: center;
+} */
+
+/* Desktop logo */
+.desktop-logo {
+    display: flex;
+    align-items: center;
+}
+
+.full-logo {
+    width: 139px;
+}
+
+.icon-logo {
+    width: 40px;
+    display: none;
+}
+
+.app-sidebar-collapsed .full-logo {
+    display: none;
+}
+
+.app-sidebar-collapsed .icon-logo {
+    display: block;
+}
+
